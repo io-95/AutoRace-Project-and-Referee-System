@@ -1,0 +1,29 @@
+version: '2.4'
+services:
+  turtlebot_racing:
+    container_name: turtlebot_racing
+    image: fbe-dockerreg.rwu.de/prj-iki-robotics/simulation/turtlebot_racing_noetic:dev
+    environment:
+      ROS_IP: "127.0.0.1"
+      ROS_HOSTNAME: "127.0.0.1"
+      ROS_MASTER_URI: "http://127.0.0.1:11311"
+      DISPLAY: $DISPLAY
+      QT_X11_NO_MITSHM: '1'
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix
+    network_mode: host
+    stdin_open: true
+    privileged: true
+    command:
+      - bash
+      - -c
+      - |
+        roslaunch turtlebot3_gazebo turtlebot3_autorace_2020.launch&
+        sleep 2
+        roslaunch turtlebot3_bringup turtlebot3_remote.launch&
+        rviz
+        #sleep 2
+        #roslaunch turtlebot3_autorace_camera intrinsic_camera_calibration.launch&
+        #sleep 2
+        #roslaunch turtlebot3_autorace_camera extrinsic_camera_calibration.launch
+    #command: tail -f /dev/null
