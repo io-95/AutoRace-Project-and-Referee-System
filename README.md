@@ -14,3 +14,4 @@ The project folder contains:
 - a folder Vorbereitung which contain Python-files that are created as preperation for the final version of the referee_system Python-file
 - the stl-file of the camera mount, which is used to set up the Raspberry Pi camera on the Turtlebot 3
 - the final version of the referee system Python-file
+- a folder doc which contains the term paper, instruction manuel of the referee system and the presentation
