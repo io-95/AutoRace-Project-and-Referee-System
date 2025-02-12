@@ -5,79 +5,49 @@ von
 Ibrahim Özel
 
 ---
-
 ### Was ist AutoRace?
-
 - Ins Leben gerufen von ROBOTIS Co. Ltd.
 - Turtlebot 3 muss autonom, eine Strecke so schnell es geht meistern
-
 ---
-
 ### Was ist AutoRace?
-
 - Ziel: Entwicklung von verschiedenen Robotik-Anwendungen fördern
 - Regularien so gering wie möglich halten
 - besagte Robotik-Anwendungen wären z.B. Bilderkennung, Hindernissen ausweichen usw.
-
 ---
-
 ### Was ist AutoRace?
-
 - Referee System: steuert Hardware auf der Rennstrecke und überwacht erfüllung der Aufgaben
-
 ---
-
 ### Was ist AutoRace?
-
 ![Turnier](/AutoRace.jpg "AutoRace Turnier Taiwan")
-
 ---
-
 ### Weiterführende Informationen
-
 - AutoRace ist Teil des STEAM CUP
 - letzter AutoRace 2022
 - hauptsächlich in Südkorea¹
 - nicht viele Informationen im Internet zu finden
-
 ---
-
 ### Weiterführende Informationen
-
 - 2020 wurden Modifikationen erlaubt
 - TURTLEBOT3, OpenCr 1.0 und Dynamixel 430 pflicht²
-
 ---
-
 ### Weiterführende Informationen
-
 ![Robot1](/Steamcup_2020_1.png "Modifizierter TB3 1")
-
 ---
-
 ### Weiterführende Informationen
-
 ![Robot1](/Steamcup_2020_2.png "Modifizierter TB3 2")
-
 ---
-
 ### STEAM CUP AutoRace Regeln
-
 - gerichtet an Highschool Schüler oder höher
 - 2-4 Personen pro Gruppe
 - Roboter muss bereits zusammen gebaut sein
 - es handelt sich, um ein Ranking game
 - Roboter ist von Typ Remote Type
-
 ---
-
 ### STEAM CUP AutoRace Regeln
-
 - der Code muss mit ROS entwickelt werden
 - STEAM CUP erlaubt modifikationen, ROBOTIS womöglich nicht³
 - keine Einschränkungen in Gewicht und Größe 
 &rarr; wenn Gefahr für beschädigung der Arena besteht, kann eingeschränkt werden
-
 ---
 
 ---
