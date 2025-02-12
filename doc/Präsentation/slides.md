@@ -100,6 +100,14 @@ Ibrahim Özel
 - Sensor 3 aktiviert und Schranke geschlossen &rarr; Aufgabe gescheitert
 - Sensor 3 ist 6 cm vor Schranke, Sensor 1 und 2 frei wählbar
 ---
+### STEAM CUP AutoRace Regeln (Tunnel)
+- kein Licht in Tunnel
+- Tunnel = 1,8m x 1,8m
+- Eingang = 30cm x 24cm
+- Farbe innen und außen = "schwarzer Schaumstoff"
+- Aufgabe gescheitert, wenn nicht verlassen wird, wenn verlassen wird erfolgreich
+- Hindernisse in Tunnel Position und Größe zufällig
+---
 ## Fragen?
 
 ---
