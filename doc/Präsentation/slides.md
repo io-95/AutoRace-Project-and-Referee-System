@@ -54,6 +54,7 @@ Ibrahim Özel
 - Roboter muss die Aufgaben autonom erfüllen
 - jede Gruppe hat **ein Versuch**
 - jedes Team hat 10 Minuten (5 Minuten Vorbereitung, 5 Minuten für alle Missionen)
+- Rang wird durch Anzahl versuche, Strafpunkte und Rundenzeit festgelegt
 ---
 ### STEAM CUP AutoRace Regeln
 > - wenn ein Roboter länger als 30 Sekunden pausiert 
@@ -73,6 +74,11 @@ Ibrahim Özel
 - Schranke &rarr; 20P
 - Tunnel &rarr; 20P
 - <= 5 Min. &rarr; 20P
+---
+### STEAM CUP AutoRace Regeln (Verkehrsampel)
+- Grün leuchtet 5 Sekunden auf
+- 5 Minütige Zeit startet automatisch, wenn Ampel auf grün schaltet
+- Sensor **muss** passiert werden während grün
 ---
 ## Fragen?
 
