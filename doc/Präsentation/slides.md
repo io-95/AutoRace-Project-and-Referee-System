@@ -87,6 +87,11 @@ Ibrahim Özel
 ### STEAM CUP AutoRace Regeln (Hindernisse)
 - Kollision mit allen Hindernissen muss vermieden werden
 - Hindernisse sind auf Fahrbahn fixiert
+- interaktion mit Rechner führt zum Scheitern der Aufgabe
+---
+### STEAM CUP AutoRace Regeln (Parken)
+- TB3 muss auf leeren Parkplatz parken
+- Aufgabe gescheitert, wenn nicht leerer Parkplatz gewählt wird
 ---
 ## Fragen?
 
