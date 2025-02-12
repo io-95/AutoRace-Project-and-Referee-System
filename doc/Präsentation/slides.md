@@ -37,7 +37,27 @@ Ibrahim Özel
 
 - AutoRace ist Teil des STEAMCUP
 - letzter AutoRace 2022
-- hauptsächlich in Südkorea
+- hauptsächlich in Südkorea¹
+- nicht viele Informationen im Internet zu finden
+
+---
+
+### Weiterführende Informationen
+
+- 2020 wurden Modifikationen erlaubt
+- TURTLEBOT3, OpenCr 1.0 und Dynamixel 430 pflicht²
+
+---
+
+### Weiterführende Informationen
+
+![Robot1](/Steamcup_2020_1.png "Modifizierter TB3 1")
+
+---
+
+### Weiterführende Informationen
+
+![Robot1](/Steamcup_2020_2.png "Modifizierter TB3 2")
 
 ---
 
@@ -46,5 +66,12 @@ Ibrahim Özel
 ---
 
 ### Quellen:
+1. http://www.steamcup.org/en/history/
+2. https://www.youtube.com/watch?v=74NnDkFFGV8
 
-https://www.facebook.com/photo/?fbid=2783005711804489&set=pcb.2783015568470170
+---
+
+### Bilder:
+1. https://www.facebook.com/photo/?fbid=2783005711804489&set=pcb.2783015568470170
+2. https://www.youtube.com/watch?v=74NnDkFFGV8 (Screenshot 0:37)
+3. https://www.youtube.com/watch?v=74NnDkFFGV8 (Screenshot 0:43)
