@@ -61,6 +61,10 @@ Ibrahim Özel
 
 ---
 
+### Regeln
+
+---
+
 ## Fragen?
 
 ---
