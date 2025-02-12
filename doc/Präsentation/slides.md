@@ -35,7 +35,6 @@ Ibrahim Özel
 ### STEAM CUP AutoRace Regeln⁴
 - gerichtet an Highschool Schüler oder höher
 - 2-4 Personen pro Gruppe
-- Roboter muss bereits zusammen gebaut sein
 ---
 ### STEAM CUP AutoRace Regeln
 - der Code muss mit ROS entwickelt werden
