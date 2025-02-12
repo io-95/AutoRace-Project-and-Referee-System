@@ -108,6 +108,9 @@ Ibrahim Özel
 - Aufgabe gescheitert, wenn nicht verlassen wird, wenn verlassen wird erfolgreich
 - Hindernisse in Tunnel Position und Größe zufällig
 ---
+### STEAM CUP AutoRace Regeln (Tunnel)
+![Map](/AutoRace%20Map.png "AutoRace Map")
+---
 ## Fragen?
 
 ---
