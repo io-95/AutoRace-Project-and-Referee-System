@@ -84,6 +84,10 @@ Ibrahim Özel
 - zufällig linkes oder rechtes Schild wird hochgeklappt
 - wenn roboter falsche Richtung wählt &rarr; Aufgabe gescheitert
 ---
+### STEAM CUP AutoRace Regeln (Hindernisse)
+- Kollision mit allen Hindernissen muss vermieden werden
+- Hindernisse sind auf Fahrbahn fixiert
+---
 ## Fragen?
 
 ---
