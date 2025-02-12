@@ -113,7 +113,7 @@ Ibrahim Özel
 ![Map](/AutoRace%20Map.png "AutoRace Map")
 ---
 ### Referee System
-- 
+- Zählt Punkte, misst Zeit, steuert Motoren und Ampel
 ---
 ## Fragen?
 
