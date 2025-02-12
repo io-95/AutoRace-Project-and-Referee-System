@@ -77,8 +77,12 @@ Ibrahim Özel
 ---
 ### STEAM CUP AutoRace Regeln (Verkehrsampel)
 - Grün leuchtet 5 Sekunden auf
-- 5 Minütige Zeit startet automatisch, wenn Ampel auf grün schaltet
+- 5-Minütige Zeit startet automatisch, wenn Ampel auf grün schaltet
 - Sensor **muss** passiert werden während grün
+---
+### STEAM CUP AutoRace Regeln (Weggabelung)
+- zufällig linkes oder rechtes Schild wird hochgeklappt
+- wenn roboter falsche Richtung wählt &rarr; Aufgabe gescheitert
 ---
 ## Fragen?
 
