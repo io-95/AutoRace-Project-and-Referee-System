@@ -33,6 +33,14 @@ Ibrahim Özel
 
 ---
 
+### Weiterführende Informationen
+
+- AutoRace ist Teil des STEAMCUP
+- letzter AutoRace 2022
+- hauptsächlich in Südkorea
+
+---
+
 ## Fragen?
 
 ---
