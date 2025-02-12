@@ -66,8 +66,15 @@ Ibrahim Özel
 - gerichtet an Highschool Schüler oder höher
 - 2-4 Personen pro Gruppe
 - Roboter muss bereits zusammen gebaut sein
-- es handelt sich um ein Ranking game
+- es handelt sich, um ein Ranking game
 - Roboter ist von Typ Remote Type
+
+---
+
+### STEAM CUP AutoRace Regeln
+
+- der Code muss mit ROS entwickelt werden
+- STEAM CUP erlaubt modifikationen, ROBOTIS womöglich nicht³
 
 ---
 
@@ -78,6 +85,7 @@ Ibrahim Özel
 ### Quellen:
 1. http://www.steamcup.org/en/history/
 2. https://www.youtube.com/watch?v=74NnDkFFGV8
+3. https://www.youtube.com/watch?v=JNj_STs3OSg
 
 ---
 
