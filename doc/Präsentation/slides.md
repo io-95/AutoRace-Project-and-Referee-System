@@ -113,7 +113,10 @@ Ibrahim Özel
 ![Map](/AutoRace%20Map.png "AutoRace Map")
 ---
 ### Referee System
-- Zählt Punkte, misst Zeit, steuert Motoren und Ampel
+- misst Zeit, steuert Motoren und Ampel⁶
+---
+### AutoRace an der Hochschule
+- 
 ---
 ## Fragen?
 
@@ -125,6 +128,7 @@ Ibrahim Özel
 3. https://www.youtube.com/watch?v=JNj_STs3OSg
 4. http://www.steamcup.org/en/img/sub/2020STEAMCUP_TB3AUTORACE_v2020.pdf
 5. https://www.youtube.com/watch?v=QtBx_MKLsPs
+6. https://github.com/ROBOTIS-GIT/autorace_referee/tree/master/autorace_rbizchallenge2017/arduino_lib_ros_msg
 ---
 
 ### Bilder:
