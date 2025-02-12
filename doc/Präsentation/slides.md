@@ -36,7 +36,7 @@ Ibrahim Özel
 ### Weiterführende Informationen
 ![Robot1](/Steamcup_2020_2.png "Modifizierter TB3 2")
 ---
-### STEAM CUP AutoRace Regeln
+### STEAM CUP AutoRace Regeln⁴
 - gerichtet an Highschool Schüler oder höher
 - 2-4 Personen pro Gruppe
 - Roboter muss bereits zusammen gebaut sein
@@ -96,6 +96,7 @@ Ibrahim Özel
 1. http://www.steamcup.org/en/history/
 2. https://www.youtube.com/watch?v=74NnDkFFGV8
 3. https://www.youtube.com/watch?v=JNj_STs3OSg
+4. http://www.steamcup.org/en/img/sub/2020STEAMCUP_TB3AUTORACE_v2020.pdf
 
 ---
 
