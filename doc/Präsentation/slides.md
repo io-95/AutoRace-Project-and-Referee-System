@@ -113,6 +113,7 @@ Ibrahim Özel
 ![Map](/AutoRace%20Map.png "AutoRace Map")
 ---
 ### Referee System
+- besteht aus Hardware (Motoren, Sensoren) und Software
 - misst Zeit, steuert Motoren und Ampel⁶
 ---
 ### AutoRace an der Hochschule
