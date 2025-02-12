@@ -75,6 +75,10 @@ Ibrahim Özel
 
 - der Code muss mit ROS entwickelt werden
 - STEAM CUP erlaubt modifikationen, ROBOTIS womöglich nicht³
+- keine Einschränkungen in Gewicht und Größe 
+&rarr; wenn Gefahr für beschädigung der Arena besteht, kann eingeschränkt werden
+
+---
 
 ---
 
