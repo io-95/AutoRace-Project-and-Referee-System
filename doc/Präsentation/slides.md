@@ -93,6 +93,13 @@ Ibrahim Özel
 - TB3 muss auf leeren Parkplatz parken
 - Aufgabe gescheitert, wenn nicht leerer Parkplatz gewählt wird
 ---
+### STEAM CUP AutoRace Regeln (Schranke)
+- 3 Sensoren
+- Sensor 1 aktiviert &rarr; Schranke schließt
+- Sensor 2 aktiviert &rarr; ein paar Sekunden später öffnet sich Schranke
+- Sensor 3 aktiviert und Schranke geschlossen &rarr; Aufgabe gescheitert
+- Sensor 3 ist 6 cm vor Schranke, Sensor 1 und 2 frei wählbar
+---
 ## Fragen?
 
 ---
