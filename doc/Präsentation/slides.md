@@ -35,7 +35,7 @@ Ibrahim Özel
 
 ### Weiterführende Informationen
 
-- AutoRace ist Teil des STEAMCUP
+- AutoRace ist Teil des STEAM CUP
 - letzter AutoRace 2022
 - hauptsächlich in Südkorea¹
 - nicht viele Informationen im Internet zu finden
@@ -61,7 +61,13 @@ Ibrahim Özel
 
 ---
 
-### Regeln
+### STEAM CUP AutoRace Regeln
+
+- gerichtet an Highschool Schüler oder höher
+- 2-4 Personen pro Gruppe
+- Roboter muss bereits zusammen gebaut sein
+- es handelt sich um ein Ranking game
+- Roboter ist von Typ Remote Type
 
 ---
 
