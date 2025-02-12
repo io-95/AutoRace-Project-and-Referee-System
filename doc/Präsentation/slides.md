@@ -107,9 +107,13 @@ Ibrahim Özel
 - Farbe innen und außen = "schwarzer Schaumstoff"
 - Aufgabe gescheitert, wenn nicht verlassen wird, wenn verlassen wird erfolgreich
 - Hindernisse in Tunnel Position und Größe zufällig
+- in Tunnel muss Kamera ausgeschaltet werden⁵
 ---
 ### STEAM CUP AutoRace Regeln (Tunnel)
 ![Map](/AutoRace%20Map.png "AutoRace Map")
+---
+### Referee System
+- 
 ---
 ## Fragen?
 
@@ -120,7 +124,7 @@ Ibrahim Özel
 2. https://www.youtube.com/watch?v=74NnDkFFGV8
 3. https://www.youtube.com/watch?v=JNj_STs3OSg
 4. http://www.steamcup.org/en/img/sub/2020STEAMCUP_TB3AUTORACE_v2020.pdf
-
+5. https://www.youtube.com/watch?v=QtBx_MKLsPs
 ---
 
 ### Bilder:
