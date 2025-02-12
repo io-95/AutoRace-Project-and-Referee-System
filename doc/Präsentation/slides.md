@@ -21,7 +21,6 @@ Ibrahim Özel
 - AutoRace ist Teil des STEAM CUP
 - letzter AutoRace 2022
 - hauptsächlich in Südkorea¹
-- nicht viele Informationen im Internet zu finden
 ---
 ### Weiterführende Informationen
 - 2020 wurden Modifikationen erlaubt
@@ -47,7 +46,7 @@ Ibrahim Özel
 ### STEAM CUP AutoRace Regeln
 - Roboter muss autonom fahren
 - Roboter muss die Aufgaben autonom erfüllen
-- jede Gruppe hat **ein Versuch**
+- jede Gruppe hat ein Versuch
 - jedes Team hat 10 Minuten (5 Minuten Vorbereitung, 5 Minuten für alle Missionen)
 - Rang wird durch Anzahl versuche, Strafpunkte und Rundenzeit festgelegt
 ---
