@@ -117,7 +117,16 @@ Ibrahim Özel
 - misst Zeit, steuert Motoren und Ampel⁶
 ---
 ### AutoRace an der Hochschule
-- 
+- Referee System braucht noch feinschliff
+- Verkehrsschilder und Hindernisse fehlen noch
+- ein TB3 reicht, wenn Modifikationen nicht erlaubt sind
+- wenn Modifikationen erlaubt, genug Platz für alle Gruppen
+---
+### AutoRace an der Hochschule
+- Tunnel muss nicht abgedeckt werden, wenn Kamera aus ist
+- zweiter Parkplatz fehlt
+- Referee System muss manuell nach jeder neu gestartet werden
+- Boden im Keller ist uneben
 ---
 ## Fragen?
 
