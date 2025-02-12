@@ -49,9 +49,31 @@ Ibrahim Özel
 - keine Einschränkungen in Gewicht und Größe 
 &rarr; wenn Gefahr für beschädigung der Arena besteht, kann eingeschränkt werden
 ---
-
+### STEAM CUP AutoRace Regeln
+- Roboter muss autonom fahren
+- Roboter muss die Aufgaben autonom erfüllen
+- jede Gruppe hat **ein Versuch**
+- jedes Team hat 10 Minuten (5 Minuten Vorbereitung, 5 Minuten für alle Missionen)
 ---
+### STEAM CUP AutoRace Regeln
+> - wenn ein Roboter länger als 30 Sekunden pausiert 
+> 
+> &rarr; Disqualifikation
 
+> - **WICHTIG**:
+> Interaktionen mit dem Rechner während dem Rennen sind verboten
+> 
+> &rarr; 5 Punkte Abzug für jede berührung
+---
+### STEAM CUP AutoRace Regeln
+- Verkehrsampel &rarr; 20P
+- Weggabelung &rarr; 20P
+- Hindernisse &rarr; 20P
+- Parken &rarr; 20P
+- Schranke &rarr; 20P
+- Tunnel &rarr; 20P
+- <= 5 Min. &rarr; 20P
+---
 ## Fragen?
 
 ---
