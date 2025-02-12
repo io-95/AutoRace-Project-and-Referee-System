@@ -15,9 +15,6 @@ Ibrahim Özel
 - besagte Robotik-Anwendungen wären z.B. Bilderkennung, Hindernissen ausweichen usw.
 ---
 ### Was ist AutoRace?
-- Referee System: steuert Hardware auf der Rennstrecke und überwacht erfüllung der Aufgaben
----
-### Was ist AutoRace?
 ![Turnier](/AutoRace.jpg "AutoRace Turnier Taiwan")
 ---
 ### Weiterführende Informationen
@@ -28,7 +25,7 @@ Ibrahim Özel
 ---
 ### Weiterführende Informationen
 - 2020 wurden Modifikationen erlaubt
-- TURTLEBOT3, OpenCr 1.0 und Dynamixel 430 pflicht²
+- TURTLEBOT3, OpenCR 1.0 und Dynamixel 430 pflicht²
 ---
 ### Weiterführende Informationen
 ![Robot1](/Steamcup_2020_1.png "Modifizierter TB3 1")
@@ -104,7 +101,6 @@ Ibrahim Özel
 - kein Licht in Tunnel
 - Tunnel = 1,8m x 1,8m
 - Eingang = 30cm x 24cm
-- Farbe innen und außen = "schwarzer Schaumstoff"
 - Aufgabe gescheitert, wenn nicht verlassen wird, wenn verlassen wird erfolgreich
 - Hindernisse in Tunnel Position und Größe zufällig
 - in Tunnel muss Kamera ausgeschaltet werden⁵
@@ -129,7 +125,6 @@ Ibrahim Özel
 - Boden im Keller ist uneben
 ---
 ## Fragen?
-
 ---
 
 ### Quellen:
