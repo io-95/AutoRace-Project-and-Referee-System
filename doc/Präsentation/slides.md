@@ -47,7 +47,7 @@ Ibrahim Özel
 - Roboter muss die Aufgaben autonom erfüllen
 - jede Gruppe hat ein Versuch
 - jedes Team hat 10 Minuten (5 Minuten Vorbereitung, 5 Minuten für alle Missionen)
-- Rang wird durch Anzahl versuche, Strafpunkte und Rundenzeit festgelegt
+- Rang wird durch Anzahl der Missions versuche, Strafpunkte und Rundenzeit festgelegt
 ---
 ### STEAM CUP AutoRace Regeln
 > - wenn ein Roboter länger als 30 Sekunden pausiert 
